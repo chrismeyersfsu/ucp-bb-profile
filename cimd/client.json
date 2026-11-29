@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/chrismeyersfsu/ucp-bb-profile@master/cimd/client.json","client_name":"BB CIMD Test","client_uri":"https://example.org/","redirect_uris":["https://example.org/cb"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","application_type":"web","scope":"openid email"}
